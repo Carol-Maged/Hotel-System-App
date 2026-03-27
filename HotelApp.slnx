@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HotelApp/HotelApp.csproj" />
+  <Project Path="HotelSystemAppUI/HotelSystemAppUI.csproj" Id="b10c4fda-f728-4d54-b36c-63175b4465b1" />
+</Solution>
